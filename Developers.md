@@ -1,7 +1,7 @@
 # 开发者 · Developers
 
 
-**当前版本 / Current version:** 1.4.0 · Electron + vanilla JS · 数据文件版本 / store version 6（旧存档的等级会按新曲线保留 / old saves keep their levels on the new curve）
+Electron + vanilla JS · 数据文件版本 / store version 6（旧存档的等级会按新曲线保留 / old saves keep their levels on the new curve）
 
 ## 数值在哪里改 / Where the numbers live
 
@@ -55,5 +55,22 @@ battles, and saves a screenshot of each step.
   The Windows build hasn't been fully tested on a real machine yet.
 
 
+## 文档 / Docs
+
+这份 Wiki 就是 repo 里的 `docs/wiki/`：在那里改，推送到 `main` 后由 `.github/workflows/wiki.yml` 自动发布到 Wiki。不要直接在 GitHub 网页上改 Wiki（下次同步会被覆盖）。每个版本的改动写在 `CHANGELOG.md`。
+This wiki is `docs/wiki/` in the repo: edit it there; a push to `main` publishes it (`.github/workflows/wiki.yml`). Don't edit the
+wiki on GitHub – the next sync overwrites it. What changed in each version goes into `CHANGELOG.md`.
+
+## 发布 / Releasing
+
+1. 改 `package.json` 的版本号，写好 `CHANGELOG.md`，提交并推送。/ Bump the version in `package.json`, update `CHANGELOG.md`, commit and push.
+2. 先建草稿发布并写好说明 / Create a draft release with its notes: `gh release create v1.2.3 --draft --title "PokePet Explorer 1.2.3" --notes-file notes.md`
+3. 推送标签 / Push the tag: `git tag -a v1.2.3 -m "PokePet Explorer 1.2.3" && git push origin v1.2.3`
+4. `.github/workflows/release.yml` 在 Mac 和 Windows 机器上打包、跑测试、在 Windows 上静默安装并启动一次，然后上传安装包并正式发布。
+   `.github/workflows/release.yml` builds on a Mac and a Windows machine, runs the tests, installs silently and starts the app on Windows, then uploads the installers and publishes the release.
+
+每次推送和 Pull Request 都会在 macOS、Windows、Linux 上跑单元测试（`.github/workflows/ci.yml`）。
+Every push and pull request runs the unit tests on macOS, Windows and Linux (`.github/workflows/ci.yml`).
+
 ---
-*宝可宠探索 1.4.0 · 内容由 [GUIDE.md](https://github.com/rios-kitchen/PokePetExplorer/blob/main/GUIDE.md) 生成 / generated from GUIDE.md · [反馈问题 / Report a problem](https://github.com/rios-kitchen/PokePetExplorer/issues/new/choose)*
+*[宝可宠探索 · PokePet Explorer](https://github.com/rios-kitchen/PokePetExplorer) · [下载 / Download](https://github.com/rios-kitchen/PokePetExplorer/releases/latest) · [反馈问题 / Report a problem](https://github.com/rios-kitchen/PokePetExplorer/issues/new/choose)*

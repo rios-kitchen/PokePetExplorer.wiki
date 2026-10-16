@@ -57,4 +57,4 @@ Right-click → "🎣 Fishing…", or 🧭 Outing → "Go fishing" (it shows how
   2.5 s longer to come. Junk gives nothing and doesn't count for daily tasks, so a couple of casts an hour is best.
 
 ---
-*宝可宠探索 1.4.0 · 内容由 [GUIDE.md](https://github.com/rios-kitchen/PokePetExplorer/blob/main/GUIDE.md) 生成 / generated from GUIDE.md · [反馈问题 / Report a problem](https://github.com/rios-kitchen/PokePetExplorer/issues/new/choose)*
+*[宝可宠探索 · PokePet Explorer](https://github.com/rios-kitchen/PokePetExplorer) · [下载 / Download](https://github.com/rios-kitchen/PokePetExplorer/releases/latest) · [反馈问题 / Report a problem](https://github.com/rios-kitchen/PokePetExplorer/issues/new/choose)*
