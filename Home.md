@@ -1,6 +1,8 @@
 # 宝可宠探索 · PokePet Explorer
 
-[下载最新版本 / Download the latest version](https://github.com/rios-kitchen/PokePetExplorer/releases/latest) · [源码与安装 / Source & install](https://github.com/rios-kitchen/PokePetExplorer#readme)
+# 下载和安装
+- [**下载最新版本** / Download the latest version](https://github.com/rios-kitchen/PokePetExplorer/releases/latest)
+- [源码与安装 / Source & install](https://github.com/rios-kitchen/PokePetExplorer#readme)
 
 一只会陪你专注、需要你照顾的像素宝可梦桌宠：番茄钟和待办，QQ 宠物式的养成、外出、钓鱼、对战与捕捉、图鉴。
 A pixel Pokémon desktop pet that keeps you company while you focus and needs your care: Pomodoro and to-dos, QQ-Pet style
